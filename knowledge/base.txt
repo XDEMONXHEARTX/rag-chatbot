@@ -1,0 +1,20 @@
+This is a sample knowledge base for the RAG chatbot demo.
+
+A Health and Life Insurance license (such as a state Life & Health license) authorizes an
+agent to sell, solicit, and advise on life insurance, health insurance, disability income,
+long-term care, annuities, and related products. It does not authorize property and casualty.
+
+Medicaid is a state and federal program that provides health coverage for low-income
+individuals and families. Eligibility varies by state.
+
+A 401(k) is an employer-sponsored retirement savings plan that lets workers defer a portion
+of their salary into investments, often with an employer match. A Roth 401(k) uses
+after-tax contributions so withdrawals in retirement are tax-free.
+
+Open enrollment is the annual period when employees can sign up for or change Medical,
+Dental, and Vision benefits. Missing the deadline generally means waiting until the next
+open enrollment or a qualifying life event.
+
+HIPAA (Health Insurance Portability and Accountability Act) protects the privacy and
+security of personally identifiable health information (PHI). Customer-service agents must
+handle PHI only on a need-to-know basis and never disclose it to unauthorized parties.
